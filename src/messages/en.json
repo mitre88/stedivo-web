@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "title": "Stedivo — Strength under control",
+    "description": "A safety-first iPhone training plan with clear sessions, recovery choices, and private on-device progress."
+  },
+  "navigation": {
+    "primary": "Primary navigation",
+    "product": "Product",
+    "privacy": "Privacy",
+    "support": "Support",
+    "language": "Language",
+    "useLight": "Use light appearance",
+    "useDark": "Use dark appearance",
+    "skip": "Skip to content"
+  },
+  "footer": {
+    "scope": "General-wellness fitness guidance for adults. Not medical care, rehabilitation, or emergency monitoring.",
+    "legalLabel": "Legal and support",
+    "privacy": "Privacy Policy",
+    "support": "Support",
+    "terms": "Terms"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Structured civilian fitness",
+      "title": "A plan you can read, adjust, and own.",
+      "body": "Stedivo brings calm structure to strength and conditioning: one clear session, visible recovery choices, and progress that stays on your iPhone.",
+      "cta": "Explore Stedivo",
+      "availability": "Built for iPhone · App Store release in preparation",
+      "proofOne": "Clear, authored progression",
+      "proofTwo": "Recovery is part of the plan",
+      "proofThree": "No account or tracking"
+    },
+    "screens": {
+      "todayAlt": "Stedivo Today screen in dark appearance showing readiness, a 25-minute session, and the Cadence Rail",
+      "planAlt": "Stedivo Plan screen showing the Foundation phase and upcoming sessions",
+      "workoutAlt": "Stedivo workout screen showing a comfortable walk, form cue, modification, pause, and safe stop controls"
+    },
+    "features": {
+      "eyebrow": "Designed around the work",
+      "title": "Know what today asks of you.",
+      "body": "The interface stays direct so you can understand the session before you begin and keep control while you move.",
+      "items": [
+        {"kicker": "Today", "title": "One clear next session", "body": "See readiness, duration, equipment, and the full warm-up-to-cooldown cadence without hunting through menus."},
+        {"kicker": "Plan", "title": "A transparent program horizon", "body": "Review the current phase, upcoming sessions, and the reason behind a change. Timelines describe structure, not promised results."},
+        {"kicker": "Recovery", "title": "Adjustment without punishment", "body": "Choose a lower-load option when your day calls for it. Missing a session never creates catch-up work."},
+        {"kicker": "Library", "title": "Movement guidance with exits", "body": "Every movement includes setup guidance, a controlled cue, a regression, and a clear signal for when to stop."}
+      ]
+    },
+    "rail": {
+      "eyebrow": "The Cadence Rail",
+      "title": "A visible path from start to finish.",
+      "body": "Stedivo’s signature rail keeps the order of the work legible. It is structure, not spectacle.",
+      "steps": [
+        {"number": "01", "title": "Check readiness", "body": "Tell the app how today feels before a session begins."},
+        {"number": "02", "title": "Follow the session", "body": "Move through warm-up, work, and cooldown with the current block always visible."},
+        {"number": "03", "title": "Record your own history", "body": "Completed sessions, effort, and plan decisions form a private local record."}
+      ]
+    },
+    "control": {
+      "eyebrow": "Control stays visible",
+      "title": "Pause, modify, or stop safely.",
+      "body": "A workout should never hide the exits. Stedivo keeps form cues and lower-load options close to the current step.",
+      "points": [
+        "Non-timed practice remains available.",
+        "Readiness choices can reduce or replace the planned session.",
+        "Stop guidance is explicit and never treated as failure."
+      ],
+      "disclaimer": "Stedivo is general-wellness fitness guidance for adults. It does not diagnose conditions, provide medical clearance, or monitor emergencies."
+    },
+    "privacy": {
+      "eyebrow": "Local-first by design",
+      "title": "Your training record stays yours.",
+      "body": "There is no Stedivo account, backend, advertising, analytics, tracking SDK, cloud sync, HealthKit integration, AI, or LiDAR in this release.",
+      "points": [
+        "Profile and safety-screening choices stay on the device.",
+        "Plans, readiness entries, and session history stay on the device.",
+        "Local reminders are scheduled through iOS only if you allow them.",
+        "Reset your local data from Stedivo Settings."
+      ],
+      "cta": "Read the Privacy Policy"
+    },
+    "final": {
+      "eyebrow": "Strength under control",
+      "title": "Build a steadier training cadence.",
+      "body": "Stedivo is being prepared for the App Store. Product, privacy, and support information will remain available here.",
+      "cta": "Contact Support"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Legal",
+    "title": "Privacy Policy",
+    "intro": "We built Stedivo so your training choices can remain private and under your control.",
+    "updated": "Last updated: August 8, 2026",
+    "sections": [
+      {
+        "title": "The short version",
+        "paragraphs": ["Stedivo does not send personal data to us. The app has no account, backend, advertising, analytics, tracking SDK, or cross-app identifier. Your profile, screening choices, plan, readiness entries, and session history are stored locally on your iPhone."]
+      },
+      {
+        "title": "Information stored on your device",
+        "paragraphs": ["To provide the app’s core functions, Stedivo stores the information you enter and the records the app creates locally."],
+        "bullets": [
+          "Adult eligibility and safety-screening responses.",
+          "Training preferences, available time, equipment choices, and recovery-day preferences.",
+          "Plan state, readiness check-ins, completed or stopped sessions, perceived effort, and local progress history.",
+          "App settings, language, appearance, haptics, and local reminder preferences."
+        ]
+      },
+      {
+        "title": "What Stedivo does not use",
+        "paragraphs": ["This release does not use HealthKit, Apple Intelligence, Foundation Models, LiDAR, ARKit, camera, microphone, contacts, location, advertising identifiers, remote analytics, or a cloud-sync service. It does not contain third-party tracking or advertising SDKs."]
+      },
+      {
+        "title": "Apple system services",
+        "paragraphs": ["Stedivo uses Apple’s local storage frameworks for app data and UserDefaults for preferences. If you grant notification permission, Stedivo asks iOS to schedule reminders on your device. We do not receive notification-delivery data.", "Stedivo does not provide in-app cloud sync. Depending on your Apple device-backup settings, iOS may include app data in a device backup managed by you and Apple. We cannot access that backup."]
+      },
+      {
+        "title": "Retention and deletion",
+        "paragraphs": ["Local data remains on your device until you reset it in Stedivo Settings, delete the app, or iOS removes it. The Reset Local Data control removes your profile, screening, plan, and session history from the app and returns it to the first safety screen. This action cannot be undone inside Stedivo."]
+      },
+      {
+        "title": "Adults only",
+        "paragraphs": ["Stedivo is designed for adults age 18 and older who can exercise independently. We do not knowingly collect personal information from children because we do not collect personal data on our servers at all."]
+      },
+      {
+        "title": "Changes to this policy",
+        "paragraphs": ["If a future version adds a service that changes this data posture, we will update this policy before that feature is released and describe the new collection, purpose, retention, and choices clearly."]
+      }
+    ],
+    "contactTitle": "Contact",
+    "contactBody": "For privacy questions, email"
+  },
+  "support": {
+    "eyebrow": "Help",
+    "title": "Stedivo Support",
+    "intro": "Tell us what happened, what you expected, and which iPhone and iOS version you use. We aim to reply within 2 business days.",
+    "emailTitle": "Email support",
+    "emailBody": "Use email for product questions, accessibility feedback, privacy requests, or a problem you can reproduce. Do not send health details that are not needed to explain the issue.",
+    "emailSubject": "Stedivo support request",
+    "emailCta": "Email Support",
+    "faqTitle": "Frequently Asked Questions",
+    "faqs": [
+      {"question": "Does Stedivo create an account or sync my data?", "answer": "No. This release has no account, backend, or in-app cloud sync. Your profile, plan, readiness entries, and session history remain in the app’s local storage on your iPhone."},
+      {"question": "How do I delete my Stedivo data?", "answer": "Open Settings in Stedivo and choose Reset Local Data. This removes the local profile, screening, plan, and session history and returns the app to its first safety screen. Deleting the app also removes its local app container, subject to your Apple device-backup settings."},
+      {"question": "What should I do when the planned session does not fit today?", "answer": "Use Adjust Plan from Today or open Recovery. Choose the lowest-load option that matches your current readiness. A missed or reduced session does not create catch-up work."},
+      {"question": "Does Stedivo provide medical advice or emergency monitoring?", "answer": "No. Stedivo provides general-wellness fitness guidance for adults. It does not diagnose, treat, rehabilitate, provide medical clearance, or monitor emergencies. Stop if warning signs appear and seek appropriate local emergency or professional help."},
+      {"question": "Why did a reminder not appear?", "answer": "Check iPhone Settings → Notifications → Stedivo and confirm notifications are allowed. Also confirm the reminder is enabled in Stedivo Settings. Reminders are scheduled locally by iOS; Stedivo has no notification server."},
+      {"question": "Which devices are supported?", "answer": "Stedivo is designed for iPhone running iOS 26 or later. App Store availability and final compatibility details will be shown on the product listing when released."}
+    ],
+    "knownTitle": "Service status",
+    "knownBody": "Stedivo has no online service or account system to monitor. If the app behaves unexpectedly, email support with the app version, iPhone model, iOS version, and the steps that led to the issue."
+  },
+  "terms": {
+    "eyebrow": "Legal",
+    "title": "Terms of Use",
+    "intro": "These terms describe the responsible use and limits of Stedivo.",
+    "updated": "Last updated: August 8, 2026",
+    "sections": [
+      {"title": "Acceptance and eligibility", "paragraphs": ["By using Stedivo, you agree to these terms. Stedivo is intended for adults age 18 and older who can exercise independently. If you do not agree, do not use the app."]},
+      {"title": "General-wellness scope", "paragraphs": ["Stedivo provides general fitness education, structured civilian strength-and-conditioning sessions, readiness choices, movement instructions, recovery options, and local progress records. It is not medical care, diagnosis, treatment, rehabilitation, physical therapy, medical clearance, or emergency monitoring.", "Training response varies with starting point, health, adherence, recovery, sleep, technique, and other individual factors. Program phases describe structure and time horizons; they do not guarantee a physical, appearance, performance, or health outcome."]},
+      {"title": "Use safely", "paragraphs": ["You remain responsible for deciding whether to start, modify, or stop activity and for using an appropriate environment and equipment. Follow the in-app setup, regression, recovery, and stop guidance. Do not ignore pain, faintness, chest symptoms, severe breathlessness, confusion, heat-illness signs, or other warning signs."], "bullets": ["Stop activity when warning signs appear.", "Seek appropriate local emergency or professional help when needed.", "Do not use Stedivo as a substitute for advice from a qualified professional who knows your circumstances.", "Do not use the app while driving or in any setting where looking at a screen would create danger."]},
+      {"title": "Acceptable use", "paragraphs": ["Use Stedivo only for lawful, personal purposes. Do not reverse engineer the app except where the law expressly permits it, interfere with its operation, misrepresent its content as medical or official military guidance, or use the Stedivo name and assets to imply an endorsement that does not exist."]},
+      {"title": "Privacy and local data", "paragraphs": ["Stedivo stores its working data locally and does not provide an account or backend in this release. You are responsible for maintaining access to your device and for any device backups you choose to use. Review the Privacy Policy for the exact data posture and deletion controls."]},
+      {"title": "Intellectual property", "paragraphs": ["Stedivo, the Cadence Rail visual system, the app icon, interface, text, and original program content are protected by applicable intellectual-property laws. These terms give you a limited, personal, non-transferable right to use the app; they do not transfer ownership of the product or brand."]},
+      {"title": "Availability and changes", "paragraphs": ["We may improve, correct, or discontinue features and content. Local-only operation reduces service dependencies but does not guarantee uninterrupted operation on every device or future operating-system version. We may update these terms when the product or law changes; the updated date will identify the current version."]},
+      {"title": "Disclaimers and limitation", "paragraphs": ["To the extent permitted by law, Stedivo is provided as available without a promise that it will meet every individual need or produce a particular result. We are not responsible for losses caused by use outside the stated scope, failure to follow warning guidance, unsafe surroundings or equipment, or loss of local data after reset, deletion, device failure, or an unavailable backup.", "Nothing in these terms excludes rights or liabilities that cannot legally be excluded under applicable consumer law."]},
+      {"title": "Governing law", "paragraphs": ["These terms are governed by the laws of Mexico, without limiting any mandatory consumer protections that apply where you live. Before starting formal proceedings, contact us so we can try to resolve the issue directly."]}
+    ],
+    "contactTitle": "Contact",
+    "contactBody": "Questions about these terms can be sent to"
+  }
+}
